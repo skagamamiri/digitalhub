@@ -1,0 +1,23 @@
+[
+{
+"id":"qr",
+"name":"QR Generator",
+"icon":"fa-qrcode",
+"category":"Utility",
+"url":"plugins/qr/index.html"
+},
+{
+"id":"delima",
+"name":"Semakan DELIMa",
+"icon":"fa-user",
+"category":"Guru",
+"url":"plugins/delima/index.html"
+},
+{
+"id":"calculator",
+"name":"Calculator",
+"icon":"fa-calculator",
+"category":"Utility",
+"url":"plugins/calculator/index.html"
+}
+]
